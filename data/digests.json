@@ -10,6 +10,155 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-22",
+      "displayDate": "Tuesday, December 22, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Alton City Center swaps padel court for dog run, limits Alton Road driveway before Jan. 5 vote",
+              "source": "Red Sidewalks",
+              "date": "Dec 22, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-22-alton-city-center-drops-padel-court/",
+              "badge": "new development"
+            },
+            {
+              "headline": "North Beach oceanfront height bonus returns Jan. 5 without two provisions planners opposed",
+              "source": "Red Sidewalks",
+              "date": "Dec 22, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-22-north-beach-oceanfront-bonus-revised-jan-5/"
+            },
+            {
+              "headline": "Morning Notes for Dec. 22: County, Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec 22, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-22/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Former aide and intern move to collect $450,000 verdict from ex-Rep. Basabe's bank accounts",
+              "source": "Red Sidewalks",
+              "date": "Dec 21, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-21-basabe-garnishment-450000-verdict/"
+            },
+            {
+              "headline": "Nightingale Manor, a 30-unit assisted living home near 17th Street, heads to foreclosure auction",
+              "source": "Red Sidewalks",
+              "date": "Dec 21, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-21-nightingale-manor-foreclosure-auction/"
+            },
+            {
+              "headline": "Lincoln Road plans its first lantern parade Jan. 23, with a free kids' workshop the week before",
+              "source": "Red Sidewalks",
+              "date": "Dec 21, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-21-lincoln-road-lantern-parade/"
+            },
+            {
+              "headline": "Christmas skips one Mid-Beach garbage pickup; water taxi and Sunny Isles bus off on the holidays",
+              "source": "Red Sidewalks",
+              "date": "Dec 21, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-21-holiday-garbage-water-taxi-sib-bus/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "Miami-Dade deputy on leave after pulling mom's hair as she holds baby at Canes game",
+              "source": "CBS Miami",
+              "date": "Dec 22, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-dade-deputy-mother-baby-miami-hurricanes-game-video/"
+            },
+            {
+              "headline": "Woman's body found in Miami-Dade office building parking lot, detectives investigating",
+              "source": "CBS Miami",
+              "date": "Dec 22, 2026",
+              "url": "https://www.cbsnews.com/miami/news/woman-found-dead-parking-lot-northeast-miami-dade-investigation/"
+            },
+            {
+              "headline": "Man and woman hospitalized after double shooting in Miami's Little Haiti neighborhood",
+              "source": "CBS Miami",
+              "date": "Dec 22, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-little-haiti-shooting-two-injured/"
+            },
+            {
+              "headline": "Miami-Dade deputy shoots, kills loose dog that ran toward him after reports of attacks, authorities say",
+              "source": "CBS Miami",
+              "date": "Dec 21, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-dade-deputy-shoots-kills-loose-dog-southwest-161st-avenue-282nd-street-sheriffs-office/"
+            },
+            {
+              "headline": "The best things to do in Miami this week, Dec. 21 to 25",
+              "source": "Miami New Times",
+              "date": "Dec 21, 2026",
+              "url": "https://www.miaminewtimes.com/arts-culture/things-to-do-in-miami-this-week-18780263/",
+              "badge": "roundup"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+              "source": "Mongabay",
+              "date": "Dec 21, 2026",
+              "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+              "summary": "Weighing less than a U.S. nickel, the thumb-sized Miipʉvʉchi shrew from Colorado's San Juan Mountains is the first newly described U.S. land mammal since 1938."
+            },
+            {
+              "headline": "Neutron and X-ray imaging reveals new Jurassic reptile species",
+              "source": "Physics World",
+              "date": "Dec 21, 2026",
+              "url": "https://physicsworld.com/a/neutron-and-x-ray-imaging-reveals-new-jurassic-reptile-species/",
+              "summary": "Advanced neutron and X-ray tomography showed that a puzzling Wyoming fossil once mistaken for a snake is actually a new aquatic Jurassic reptile—the oldest known member of its order in North America."
+            },
+            {
+              "headline": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
+              "source": "Phys.org",
+              "date": "Dec 21, 2026",
+              "url": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html",
+              "summary": "NASA's four-satellite PUNCH mission tracked a solar storm across space and predicted its arrival at Earth within 30 minutes, a major leap for space-weather forecasting."
+            },
+            {
+              "headline": "New radio survey reveals distant parts of the universe never seen before",
+              "source": "Phys.org",
+              "date": "Dec 21, 2026",
+              "url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
+              "summary": "The first public release of the high-resolution LOFAR Two-Metre Sky Survey delivers over 4,000 radio images with 20 times finer detail, exposing supermassive black hole jets and gravitational lenses."
+            },
+            {
+              "headline": "New map solves old mystery",
+              "source": "Sloan Digital Sky Survey (SDSS)",
+              "date": "Dec 21, 2026",
+              "url": "https://www.sdss.org/new-map-solves-old-mystery/",
+              "summary": "Astronomers mapped full optical spectra across every point of the Lagoon Nebula to solve an 80-year-old puzzle about the chemical composition of gas between stars."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "Miami Herald (miamiherald.com timed out)"
+      ]
+    },
+    {
       "date": "2026-12-21",
       "displayDate": "Monday, December 21, 2026",
       "title": "Miami Beach & Miami local news",

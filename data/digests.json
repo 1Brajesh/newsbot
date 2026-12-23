@@ -10,6 +10,172 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-23",
+      "displayDate": "Wednesday, December 23, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "New on the block: Alma Cubana's liquor license, Playboy venture takes the Freehand's food license",
+              "source": "Red Sidewalks",
+              "date": "Dec 23, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-23-new-on-the-block-alma-cubana-playboy/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Ocean Drive lines up a week of holiday events, from a skate night to a pet parade",
+              "source": "Red Sidewalks",
+              "date": "Dec 23, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-23-ocean-drive-holiday-week-events/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Morning Notes for Dec. 23: County, Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec 23, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-23/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Bodycam video shows violent Miami Beach hotel arrest as man allegedly chokes police officers",
+              "source": "CBS Miami",
+              "date": "Dec 22, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-beach-police-body-camera-trespassing-battery-officers-arrest/"
+            },
+            {
+              "headline": "Miami Beach resort tax brought in $7.94 million in November, a record for the month, mayor says",
+              "source": "Red Sidewalks",
+              "date": "Dec 22, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-22-resort-tax-november-record/"
+            },
+            {
+              "headline": "Builder files permit for seven-story workforce apartments at 1960 Normandy Drive",
+              "source": "Red Sidewalks",
+              "date": "Dec 22, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-22-1960-normandy-live-local-permit/"
+            },
+            {
+              "headline": "Byron Carlyle design contract passed 6-1; Suarez now pushes a first-run movie theater",
+              "source": "Red Sidewalks",
+              "date": "Dec 22, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-22-byron-carlyle-design-vote-movie-theater/"
+            },
+            {
+              "headline": "Building permit sought for 23 apartments on a former BellSouth yard at 1440 Michigan Ave.",
+              "source": "Red Sidewalks",
+              "date": "Dec 22, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-22-1440-michigan-apartments-permit/"
+            },
+            {
+              "headline": "Miami Beach rip current risk high until 7 a.m. Thursday",
+              "source": "Miami Beach Daily",
+              "date": "Dec 22, 2026",
+              "url": "https://miamibeachdaily.com/miami-beach-rip-current-risk-high/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "Man taken to trauma center after shots fired into apartment building in Miami's Little Havana",
+              "source": "CBS Miami",
+              "date": "Dec 22, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-apartment-building-shooting-man-taken-ryder-trauma-center/"
+            },
+            {
+              "headline": "Pedestrian killed after being struck by vehicle in southwest Miami-Dade shopping center parking lot",
+              "source": "CBS Miami",
+              "date": "Dec 22, 2026",
+              "url": "https://www.cbsnews.com/miami/news/pedestrian-fatal-crash-southwest-miami-dade-shopping-center-islas-canarias-december-22-2026/"
+            },
+            {
+              "headline": "Delta, American waive fees to change holiday flights as storm threatens travel",
+              "source": "CBS Miami",
+              "date": "Dec 22, 2026",
+              "url": "https://www.cbsnews.com/miami/news/delta-american-airlines-waive-change-fees-holiday-storm-miami-international-airport-christmas-travel/",
+              "badge": "new development"
+            },
+            {
+              "headline": "5 Jackson employees take major career step after graduating from pharmacy program at Miami-Dade College",
+              "source": "WSVN 7News",
+              "date": "Dec 22, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/jackson-health-upskill-miami-graduates/"
+            },
+            {
+              "headline": "Heat's Adebayo, Canes' Malachi Toney invite hundreds of kids to Kaseya Center for record-setting toy drive",
+              "source": "WSVN 7News",
+              "date": "Dec 22, 2026",
+              "url": "https://wsvn.com/sports/college/miami-hurricanes/bam-adebayo-malachi-toney-toy-drive/"
+            },
+            {
+              "headline": "Christmas Day in South Florida 2026: What's open and closed",
+              "source": "NBC 6 South Florida",
+              "date": "Dec 22, 2026",
+              "url": "https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "A Dark Matter Detector Has Picked Up a Mysterious Signal Physicists Can't Explain",
+              "source": "ScienceAlert",
+              "date": "Dec 23, 2026",
+              "url": "https://www.sciencealert.com/a-dark-matter-detector-has-picked-up-a-mysterious-signal-physicists-cant-explain",
+              "summary": "Deep underground inside the LUX-ZEPLIN liquid-xenon chamber, researchers recorded a clean, unusually high-energy 248 keV flash that still defies every known background explanation more than three years later."
+            },
+            {
+              "headline": "A Colossal Prehistoric Whale Reveals One of The Oldest-Known Whale Fall Ecosystems",
+              "source": "ScienceAlert",
+              "date": "Dec 23, 2026",
+              "url": "https://www.sciencealert.com/a-colossal-prehistoric-whale-reveals-one-of-the-oldest-known-whale-fall-ecosystems",
+              "summary": "A 40-million-year-old Perucetus colossus skeleton unearthed in Peru's Ica Desert has given paleontologists a rare look at one of the earliest deep-sea ecosystems ever sustained by a sunken whale carcass."
+            },
+            {
+              "headline": "The Inside of The Human Womb Is Not as Dark as We Thought, Scientists Suggest",
+              "source": "ScienceAlert",
+              "date": "Dec 23, 2026",
+              "url": "https://www.sciencealert.com/the-inside-of-the-human-womb-is-not-as-dark-as-we-thought-scientists-suggest",
+              "summary": "New computer modeling from the University of Waikato suggests enough filtered outside light reaches the human uterus to make it roughly as bright as a moonlit night, reshaping questions about early fetal vision."
+            },
+            {
+              "headline": "NASA's Roman Coronagraph Achieves Key Goal",
+              "source": "NASA JPL",
+              "date": "Dec 22, 2026",
+              "url": "https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal/",
+              "summary": "NASA's Roman Space Telescope coronagraph blocked a distant star's glare by more than 10 million times, surpassing its key benchmark for directly imaging faint exoplanets."
+            },
+            {
+              "headline": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
+              "source": "Phys.org (Leiden University)",
+              "date": "Dec 22, 2026",
+              "url": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
+              "summary": "Radio and optical images of a galaxy a billion light-years away revealed vast glowing filaments suggesting giant galaxies bulk up in sudden, popcorn-like merger bursts rather than steadily."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": []
+    },
+    {
       "date": "2026-12-22",
       "displayDate": "Tuesday, December 22, 2026",
       "title": "Miami Beach & Miami local news",

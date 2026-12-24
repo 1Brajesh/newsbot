@@ -10,6 +10,185 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-24",
+      "displayDate": "Thursday, December 24, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Bal Harbour approves its first stormwater fee; charges start showing on February bills",
+              "source": "Red Sidewalks",
+              "date": "Dec 24, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-24-bal-harbour-stormwater-fee-approved/",
+              "badge": "new development"
+            },
+            {
+              "headline": "Condo on the Champlain Towers South site ranks among November's biggest U.S. apartment starts",
+              "source": "Red Sidewalks",
+              "date": "Dec 24, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-24-delmore-surfside-november-starts/"
+            },
+            {
+              "headline": "This weekend on the islands: markets, a free day at The Bass and music on Lincoln Road",
+              "source": "Red Sidewalks",
+              "date": "Dec 24, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-24-this-weekend-on-the-islands/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Morning Notes for Dec. 24: County, Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec 24, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-24/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Harbour Club on Bay Road called back to Planning Board over violations",
+              "source": "Red Sidewalks",
+              "date": "Dec 23, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-23-harbour-club-planning-board-violations/"
+            },
+            {
+              "headline": "City's live-music fast track for restaurants expires Dec. 31, weeks before a vote to extend it",
+              "source": "Red Sidewalks",
+              "date": "Dec 23, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-23-live-music-fast-track-expires-dec-31/"
+            },
+            {
+              "headline": "Bodycam video shows Miami Beach Police discovering over 700 fraudulent checks, other items after traffic stop; 2 arrested",
+              "source": "WSVN 7News",
+              "date": "Dec 23, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/two-arrested-organized-crime-investigation/"
+            },
+            {
+              "headline": "2 hospitalized, 2 in custody after road rage incident that flipped car along I-195",
+              "source": "WSVN 7News",
+              "date": "Dec 23, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/julia-tuttle-causeway-rollover-incident/"
+            },
+            {
+              "headline": "Fontainebleau Miami Beach wins court fight over condo-hotel short-term rental rules",
+              "source": "The Miami Lookout",
+              "date": "Dec 23, 2026",
+              "url": "https://miamilookout.com/article/fontainebleau-miami-beach-wins-condo-hotel-short-term-rental-rules-lawsuit"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "Driver critically wounded in shooting, girl hurt in crash near Northwest 8th Avenue in Miami",
+              "source": "CBS Miami",
+              "date": "Dec 23, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-driver-found-shot-after-crash-girl-passenger-ryder-trauma-december-23-2026/"
+            },
+            {
+              "headline": "2 hospitalized after box truck rolls over in Miami, fire rescue says",
+              "source": "NBC 6 South Florida",
+              "date": "Dec 23, 2026",
+              "url": "https://www.nbcmiami.com/news/local/2-hospitalized-after-box-truck-rollovers-in-miami-fire-rescue-says/3903895/"
+            },
+            {
+              "headline": "Downtown Miami's Waldorf Astoria tops off at 1,049 feet as the city's first supertall, with over 90% of its condos sold",
+              "source": "The Miami Lookout",
+              "date": "Dec 23, 2026",
+              "url": "https://miamilookout.com/article/downtown-miami-waldorf-astoria-300-biscayne-boulevard-tops-off-1049-feet-first-supertall"
+            },
+            {
+              "headline": "Miami will study annexing nearby areas to offset a $65 million Amendment 3 hit",
+              "source": "The Miami Lookout",
+              "date": "Dec 23, 2026",
+              "url": "https://miamilookout.com/article/miami-annexation-study-amendment-3-65-million-city-vs-unincorporated-tax-rates"
+            },
+            {
+              "headline": "Attorney calls for justice for family after boat captain not prosecuted in deadly Biscayne Bay collision",
+              "source": "WSVN 7News",
+              "date": "Dec 23, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/biscayne-bay-boat-crash-justice/"
+            },
+            {
+              "headline": "Woman arrested in North Miami Beach over $582K mortgage fraud scheme, authorities say",
+              "source": "WSVN 7News",
+              "date": "Dec 23, 2026",
+              "url": "https://wsvn.com/news/local/woman-arrested-mortgage-fraud/"
+            },
+            {
+              "headline": "Holtz Children's Hospital hosts winter-themed shopping event for patients and their families",
+              "source": "WSVN 7News",
+              "date": "Dec 23, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/holtz-childrens-hospital-snowpile-toys/"
+            },
+            {
+              "headline": "Bulls rout Heat 143-110 behind Buddy Hield's 25 off the bench, ending Miami's home streak",
+              "source": "CBS Miami",
+              "date": "Dec 23, 2026",
+              "url": "https://www.cbsnews.com/miami/news/bulls-heat-143-110-buddy-hield-25-off-bench-home-streak-ends-dancer-stretcher/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "Physicists use light to 'see' an atom, without actually illuminating it",
+              "source": "MIT News",
+              "date": "Dec 23, 2026",
+              "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+              "summary": "MIT physicists found a nondestructive way to read an atom's quantum state without scattering photons off it, a trick that could speed up future quantum computers."
+            },
+            {
+              "headline": "Three time crystals on a chip lock into a shared rhythm",
+              "source": "Phys.org (Paul Drude Institute)",
+              "date": "Dec 22, 2026",
+              "url": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
+              "summary": "Researchers synced three microscopic time crystals on a single semiconductor chip so they tick together like linked clocks, opening a path to ultra-precise quantum timing."
+            },
+            {
+              "headline": "NASA's Hubble Data Helps Crack Egg-Shaped Dwarf Planet's Interior",
+              "source": "NASA Science",
+              "date": "Dec 21, 2026",
+              "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+              "summary": "Twenty years of Hubble observations reveal that Haumea—a fast-spinning, egg-shaped dwarf planet beyond Neptune—has a distinct rocky core wrapped in a thick icy mantle."
+            },
+            {
+              "headline": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
+              "source": "Phys.org (Subaru Telescope)",
+              "date": "Dec 22, 2026",
+              "url": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
+              "summary": "Astronomers identified 352 radio-blasting supermassive black hole candidates from just 800 million to 1.6 billion years after the Big Bang, offering a rare look at how early cosmic giants grew."
+            },
+            {
+              "headline": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
+              "source": "Phys.org (CU Boulder)",
+              "date": "Dec 22, 2026",
+              "url": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
+              "summary": "CU Boulder physicists showed that liquid crystals first spotted in the late 1800s can be steered with lasers to store and process data using far less power than conventional electronics."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "Nature (www.nature.com returned HTTP 503 when checking a human-evolution article)"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "displayDate": "Wednesday, December 23, 2026",
       "title": "Miami Beach & Miami local news",

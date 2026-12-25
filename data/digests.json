@@ -10,6 +10,189 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-25",
+      "displayDate": "Friday, December 25, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "North Bay Village plans 19-program recreation pilot in January; board turns to Ansin Park Jan. 5",
+              "source": "Red Sidewalks",
+              "date": "Dec 25, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-25-north-bay-village-recreation-pilot-ansin-park/"
+            },
+            {
+              "headline": "Morning Notes for Dec. 25: County, Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec 25, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-25/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Several blocks of Ocean Drive close to traffic for holiday celebrations on Miami Beach",
+              "source": "NBC 6 South Florida",
+              "date": "Dec 24, 2026",
+              "url": "https://www.nbcmiami.com/news/local/ocean-drive-pedestrian-promenade-close-traffic-holiday-celebrations-miami-beach/3904153/"
+            },
+            {
+              "headline": "Normandy Isle padel club, cited for late hours, asks to open courts 6 a.m. to 11 p.m.",
+              "source": "Red Sidewalks",
+              "date": "Dec 24, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-24-padel-point-hours-normandy-drive/"
+            },
+            {
+              "headline": "Driver's license test-taker arrested at Miami Beach Tax Collector office, accused of cheating with an earpiece",
+              "source": "Red Sidewalks",
+              "date": "Dec 24, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-24-tax-collector-license-test-cheating-arrest/"
+            },
+            {
+              "headline": "North Beach's Blue Flamingo Suites faces a $2.4 million foreclosure suit",
+              "source": "Red Sidewalks",
+              "date": "Dec 24, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-24-blue-flamingo-suites-foreclosure/"
+            },
+            {
+              "headline": "Miami Beach opens two city fitness centers free to residents for January",
+              "source": "Red Sidewalks",
+              "date": "Dec 24, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-24-free-fitness-centers-january/"
+            },
+            {
+              "headline": "Miami Beach will run free shuttles from six garages and trolleys until 2 a.m. on New Year's Eve",
+              "source": "Red Sidewalks",
+              "date": "Dec 24, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-24-new-years-eve-shuttles-trolleys/"
+            },
+            {
+              "headline": "Miami Beach's West Avenue gets giant glowing petals: Alex Proba's open-air Where We Bloom sculpture is up at Sunset Green through March",
+              "source": "Miami Lookout",
+              "date": "Dec 23, 2026",
+              "url": "https://miamilookout.com/article/where-we-bloom-alex-proba-sunset-green-1255-west-avenue-miami-beach-through-march-2027"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "Judge throws out lawsuit challenging Donald Trump's planned presidential library tower in Miami",
+              "source": "WSVN 7News / AP",
+              "date": "Dec 24, 2026",
+              "url": "https://wsvn.com/news/politics/trump-miami-library-lawsuit-dismissed/"
+            },
+            {
+              "headline": "Trio of US service members rescue father and 4-year-old son who fell into Biscayne Bay",
+              "source": "WSVN 7News",
+              "date": "Dec 24, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/us-service-members-save-boy/"
+            },
+            {
+              "headline": "Miami-Dade Fire Rescue truck gets into traffic crash near NW 29 St while transporting patient",
+              "source": "WSVN 7News",
+              "date": "Dec 24, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/firefighters-traffic-crash-miami-dade/"
+            },
+            {
+              "headline": "Man accused in 5-year-old's shooting in NW Miami-Dade charged with attempted 2nd-degree murder",
+              "source": "WSVN 7News",
+              "date": "Dec 24, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/man-arrested-miami-dade-child-shooting/"
+            },
+            {
+              "headline": "Shorter lines, smooth sailing for travelers at MIA and FLL on Christmas Eve despite delays, storms nationwide",
+              "source": "WSVN 7News",
+              "date": "Dec 24, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/south-florida-airport-delays-drop/"
+            },
+            {
+              "headline": "Canes PG Acaden Lewis donates 50 wrapped toys to pediatric patients at Holtz Children's Hospital",
+              "source": "WSVN 7News",
+              "date": "Dec 24, 2026",
+              "url": "https://wsvn.com/sports/college/miami-hurricanes/miami-hurricanes-acaden-lewis-toy-donation/"
+            },
+            {
+              "headline": "Porch pirate steals South Florida family's Christmas gifts, but community comes to the rescue",
+              "source": "CBS Miami",
+              "date": "Dec 24, 2026",
+              "url": "https://www.cbsnews.com/miami/news/south-florida-porch-pirate-stolen-christmas-gifts-community-support/"
+            },
+            {
+              "headline": "North Miami: Turnberry unveils Beach House, a 36-story condo tower on SoLé Mia's 7-acre lagoon starting at $855,000",
+              "source": "Miami Lookout",
+              "date": "Dec 23, 2026",
+              "url": "https://miamilookout.com/article/north-miami-turnberry-unveils-beach-house-36-story-condo-tower-sole-mia-crystal-lagoon"
+            },
+            {
+              "headline": "Miami-Dade breaks its all-time $10M+ and $30M+ home sales records, while $300K–$400K condo sales jump 23%",
+              "source": "Miami Lookout",
+              "date": "Dec 23, 2026",
+              "url": "https://miamilookout.com/article/miami-dade-breaks-all-time-10m-30m-home-sales-records-300k-400k-condos-jump-23-percent"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "Physicists Find Hints of a New Form of Radioactivity Hiding in Decades-Old Experiments",
+              "source": "ScienceAlert",
+              "date": "Dec 25, 2026",
+              "url": "https://www.sciencealert.com/physicists-find-hints-of-a-new-form-of-radioactivity-hiding-in-decades-old-experiments",
+              "summary": "Physicists propose that unstable nuclei can undergo simultaneous alpha and beta decay in a single quantum event, and argue clues to it may have been sitting in nuclear physics data for decades."
+            },
+            {
+              "headline": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+              "source": "Phys.org",
+              "date": "Dec 24, 2026",
+              "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+              "summary": "The James Webb Space Telescope spotted a tight cluster of five early galaxies apparently merging into a giant cluster core, showing that close galactic encounters were already shutting down star formation in the young universe."
+            },
+            {
+              "headline": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+              "source": "Phys.org / Michigan Medicine",
+              "date": "Dec 24, 2026",
+              "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+              "summary": "Scientists finally captured the first atomic-level view of the active enzyme behind biological methane production, revealing how its nickel center changes shape to trap and process molecules."
+            },
+            {
+              "headline": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
+              "source": "Phys.org / NASA",
+              "date": "Dec 23, 2026",
+              "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+              "summary": "Curiosity surpassed Opportunity at 5,112 Martian days to become the longest-running spacecraft on another world's surface, marking the milestone with a fresh composite selfie in Gale Crater."
+            },
+            {
+              "headline": "New map of Lagoon Nebula solves decades-old cosmic mystery",
+              "source": "Phys.org / Carnegie Institution for Science",
+              "date": "Dec 22, 2026",
+              "url": "https://phys.org/news/2026-12-lagoon-nebula-decades-cosmic-mystery.html",
+              "summary": "A detailed new map of the Lagoon Nebula uncovered small-scale temperature variations in its glowing gas that finally reconcile two long-conflicting methods astronomers use to measure cosmic elements."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "Local 10 (www.local10.com returned HTTP 404 on a Dec. 24 Miami-Dade IT-director fraud article)"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "displayDate": "Thursday, December 24, 2026",
       "title": "Miami Beach & Miami local news",

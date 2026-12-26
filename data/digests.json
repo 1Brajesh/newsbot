@@ -10,6 +10,160 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-26",
+      "displayDate": "Saturday, December 26, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Morning Notes for Dec. 26: County, Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 26, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-26/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "The James Nautilus to open in Miami Beach in January",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 25, 2026",
+              "url": "https://miamibeachdaily.com/james-nautilus-miami-beach-opening-january/"
+            },
+            {
+              "headline": "Miami Beach Christmas cold front: record 87, then 57",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 23, 2026",
+              "url": "https://miamibeachdaily.com/miami-beach-christmas-cold-front-storms/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "Man dead after crash on I-95 shuts down SB lanes in Miami",
+              "source": "WSVN 7News",
+              "date": "Dec. 26, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/man-killed-i-95-collision/"
+            },
+            {
+              "headline": "Waterfront, privacy and prestige: What wealthy homebuyers wanted this year",
+              "source": "Miami Herald",
+              "date": "Dec. 26, 2026",
+              "url": "https://www.miamiherald.com/news/business/real-estate-news/article318707173.html"
+            },
+            {
+              "headline": "World's largest hospital ship departs PortMiami for two-month humanitarian mission",
+              "source": "Local 10",
+              "date": "Dec. 25, 2026",
+              "url": "https://www.local10.com/news/local/2026/12/25/worlds-largest-hospital-ship-departs-portmiami-for-two-month-humanitarian-mission/"
+            },
+            {
+              "headline": "3 service members reunite with father-son duo they saved from Biscayne Bay on Christmas Eve",
+              "source": "WSVN 7News",
+              "date": "Dec. 25, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/father-son-meet-water-rescuers/",
+              "badge": "new development"
+            },
+            {
+              "headline": "Miami's Christmas Day cold snap surprises tourists expecting tropical weather",
+              "source": "CBS Miami",
+              "date": "Dec. 25, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miamis-christmas-day-cold-snap-surprises-tourists-expecting-tropical-weather/"
+            },
+            {
+              "headline": "Jewish volunteers take over Salvation Army kitchen to serve the needy for Christmas",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 25, 2026",
+              "url": "https://www.nbcmiami.com/good-news/jewish-volunteers-take-over-salvation-army-kitchen-to-serve-the-needy-for-christmas/3904399/"
+            },
+            {
+              "headline": "Injured hawk rescued by Pelican Harbor Seabird Station after being spotted on ground in North Miami",
+              "source": "WSVN 7News",
+              "date": "Dec. 25, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/red-shouldered-hawk-pelican-harbor/"
+            },
+            {
+              "headline": "Norwegian Cruise Line passenger arrested in Miami, accused of stealing $23,000 Rolex",
+              "source": "CBS Miami",
+              "date": "Dec. 25, 2026",
+              "url": "https://www.cbsnews.com/miami/news/norwegian-cruise-line-passenger-arrested-in-miami-accused-of-stealing-23000-rolex/"
+            },
+            {
+              "headline": "Dispute between 2 men ends in shooting in southwest Miami-Dade",
+              "source": "Local 10",
+              "date": "Dec. 25, 2026",
+              "url": "https://www.local10.com/news/local/2026/12/25/dispute-between-2-men-ends-in-shooting-in-southwest-miami-dade/"
+            },
+            {
+              "headline": "Woman found shot Christmas morning in Miami-Dade",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 25, 2026",
+              "url": "https://www.nbcmiami.com/news/local/woman-found-shot-christmas-morning-in-miami-dade/3904364/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "Behold, The World's Smallest Christmas Tree Decorated With Quantum Physics",
+              "source": "ScienceAlert",
+              "date": "Dec. 25, 2026",
+              "url": "https://www.sciencealert.com/tis-the-season-physicists-have-created-the-worlds-smallest-christmas-tree-decorated-with-quantum-mechanics",
+              "summary": "Physicists synthesized a single-molecule nanographene tree just 39 carbon atoms wide and mapped its quantum electron states with a scanning microscope so different voltages light up like tiny holiday bulbs."
+            },
+            {
+              "headline": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+              "source": "Phys.org",
+              "date": "Dec. 25, 2026",
+              "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+              "summary": "A new Science Advances study re-examining cut-marked Neanderthal bones from Les Pradelles in France challenges the long-held assumption that those marks are clear evidence of cannibalism."
+            },
+            {
+              "headline": "Changing laser color redirects electrons from a single molecule without moving the beam",
+              "source": "Phys.org",
+              "date": "Dec. 24, 2026",
+              "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+              "summary": "Researchers at Kindai University found that simply tuning a laser's wavelength steers where electrons escape from a single molecule, opening a new way to control matter at the atomic scale."
+            },
+            {
+              "headline": "Nobel-winning UW lab designs proteins that could help repair bones and make computer chips",
+              "source": "GeekWire",
+              "date": "Dec. 24, 2026",
+              "url": "https://www.geekwire.com/2026/nobel-winning-uw-lab-designs-proteins-that-could-help-repair-bones-and-make-computer-chips/",
+              "summary": "Scientists at the University of Washington's Institute for Protein Design built custom proteins that guide mineral growth like nature does for shells and bones, with potential uses from bone repair to electronics."
+            },
+            {
+              "headline": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+              "source": "Space.com",
+              "date": "Dec. 24, 2026",
+              "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+              "summary": "NASA's Anil Menon and Canada's Joshua Kutryk ventured outside the International Space Station on Christmas Eve to replace a failed coolant pump, prepping the hardware before a stubborn fluid line paused the swap."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "Red Sidewalks (Dec. 26 article URLs blocked with HTTP 403)"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "displayDate": "Friday, December 25, 2026",
       "title": "Miami Beach & Miami local news",

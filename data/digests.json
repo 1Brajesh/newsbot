@@ -10,6 +10,125 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-27",
+      "displayDate": "Sunday, December 27, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Morning Notes for Dec. 27: County, Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 27, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-27/",
+              "badge": "roundup"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "Search underway for 74-year-old man reported missing from the City of Miami",
+              "source": "WSVN 7News",
+              "date": "Dec. 26, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/search-underway-for-74-year-old-man-reported-missing-from-the-city-of-miami/"
+            },
+            {
+              "headline": "1 dead, 1 hospitalized, 1 in custody after shooting in North Miami",
+              "source": "WSVN 7News",
+              "date": "Dec. 26, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/north-miami-nightclub-police-presence/"
+            },
+            {
+              "headline": "Teenager kills father, injures mother, sibling in SW Miami-Dade stabbing",
+              "source": "WSVN 7News",
+              "date": "Dec. 26, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/teenager-kills-father-injures-mother-sibling-in-sw-miami-dade-stabbing/"
+            },
+            {
+              "headline": "Social media video shows man striking other person with a gun after argument in Miami",
+              "source": "WSVN 7News",
+              "date": "Dec. 26, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/miami-ivy-riverfront-violence/"
+            },
+            {
+              "headline": "U.S. military activity near Cuba raises questions about possible strike",
+              "source": "Local 10 News",
+              "date": "Dec. 26, 2026",
+              "url": "https://www.local10.com/news/local/2026/12/26/us-military-activity-near-cuba-raises-questions-about-possible-strike/"
+            },
+            {
+              "headline": "Authorities search for crook who stole parts from several AC units at NW Miami-Dade church",
+              "source": "WSVN 7News",
+              "date": "Dec. 25, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/crook-steals-church-ac-parts/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way",
+              "source": "Live Science",
+              "date": "Dec. 27, 2026",
+              "url": "https://www.livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week",
+              "summary": "NASA's Nancy Grace Roman Space Telescope captured a sweeping view of 10 million stars in the Large Magellanic Cloud, the largest satellite galaxy orbiting the Milky Way."
+            },
+            {
+              "headline": "Second Spacewalk Begins to Replace Failed Pump Module",
+              "source": "NASA",
+              "date": "Dec. 27, 2026",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+              "badge": "new development",
+              "summary": "After a stuck fluid line cut short their Christmas Eve repair, astronauts Anil Menon and Joshua Kutryk headed back outside the ISS this morning to finish replacing a failed external cooling pump."
+            },
+            {
+              "headline": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+              "source": "ScienceDaily",
+              "date": "Dec. 26, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+              "summary": "Mathematician Levent Alpöge used AI to produce a 17-million-line claimed proof of the 165-year-old generalized Riemann hypothesis—one experts think is likely right, even though no human fully grasps it yet."
+            },
+            {
+              "headline": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+              "source": "ScienceDaily",
+              "date": "Dec. 26, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+              "summary": "University of Geneva researchers trained a machine learning model on gut bacteria in stool samples to spot 90% of colorectal cancer cases, pointing toward much simpler, noninvasive screening."
+            },
+            {
+              "headline": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+              "source": "ScienceDaily",
+              "date": "Dec. 25, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+              "summary": "Using X-ray scans on a museum rock collected over 130 years ago, Kew scientists stumbled on a remarkably preserved dinosaur-era flower fossil, newly named Tomlinsoniella pedicellata."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "Phys.org RSS (HTTP 429 rate-limited)",
+        "WLRN RSS (HTTP 404)"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "displayDate": "Saturday, December 26, 2026",
       "title": "Miami Beach & Miami local news",

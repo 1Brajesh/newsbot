@@ -10,6 +10,122 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-28",
+      "displayDate": "Monday, December 28, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Morning Notes for Dec. 28: Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 28, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-28/",
+              "badge": "roundup"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "Cuban Americans in Little Havana, SW Miami-Dade rejoice, express hope for Cuba’s future in wake of US airstrikes",
+              "source": "WSVN 7News",
+              "date": "Dec. 28, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/cubans-celebrate-us-cuba-strikes/",
+              "badge": "new development"
+            },
+            {
+              "headline": "Will rents go up or down? What Miami’s apartment market looks like in 2027",
+              "source": "Miami Herald",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.miamiherald.com/news/business/real-estate-news/article318704717.html"
+            },
+            {
+              "headline": "333 Miami Open padel night raises $50,000 for survivors",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 28, 2026",
+              "url": "https://miamibeachdaily.com/333-miami-open-padel-holocaust-survivors/"
+            },
+            {
+              "headline": "Shorty’s BBQ flagship location in SW Miami-Dade closes after 75 years of operation",
+              "source": "WSVN 7News",
+              "date": "Dec. 27, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/shortys-bbq-flagship-location-in-sw-miami-dade-closes-after-75-years-of-operation/"
+            },
+            {
+              "headline": "MIA, FLL flyers heading north face delays as nor’easter hits coast",
+              "source": "WSVN 7News",
+              "date": "Dec. 27, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/mia-fll-flyers-heading-north-face-delays-as-noreaster-hits-coast/"
+            },
+            {
+              "headline": "1 dead, 1 hospitalized in NW Miami-Dade home shooting",
+              "source": "WSVN 7News",
+              "date": "Dec. 27, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/1-dead-1-hospitalized-in-nw-miami-dade-home-shooting/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+              "source": "Space.com",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+              "summary": "NASA is rolling its Artemis III Space Launch System rocket out to the launch pad at Kennedy Space Center today in a 12-hour trek for its first pad tests."
+            },
+            {
+              "headline": "Real-Life “Dune” Sandworms Hold 540 Million Years of Evolutionary Secrets",
+              "source": "SciTechDaily",
+              "date": "Dec. 27, 2026",
+              "url": "https://scitechdaily.com/real-life-dune-sandworms-hold-540-million-years-of-evolutionary-secrets/",
+              "summary": "Researchers studying ancient marine priapulid worms found genetic clues spanning 540 million years that reshape how scientists think complex animal life evolved."
+            },
+            {
+              "headline": "Astronomers merged starlight from two telescopes using a glass chip about an inch wide",
+              "source": "Earth.com",
+              "date": "Dec. 27, 2026",
+              "url": "https://www.earth.com/space/astronomers-merged-starlight-from-two-telescopes-using-a-glass-chip-about-an-inch-wide/",
+              "summary": "A tiny, inch-wide photonic glass chip combined light from two Mount Wilson telescopes and spotted a star too faint for the bulky mirror system it replaced."
+            },
+            {
+              "headline": "Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations",
+              "source": "SciTechDaily",
+              "date": "Dec. 26, 2026",
+              "url": "https://scitechdaily.com/ancient-star-with-bizarre-chemistry-defies-astronomers-expectations/",
+              "summary": "A 14,000-light-year-distant star called DESI 1917 has less than one-millionth of the Sun's iron yet unusually high levels of strontium and barium, challenging models of how the universe's first stars forged heavy elements."
+            },
+            {
+              "headline": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+              "source": "Phys.org",
+              "date": "Dec. 26, 2026",
+              "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+              "summary": "A fossilized spiral-horned antelope skull discovered in northern China 30 years ago turned out to bridge traits of two extinct species, suggesting they were actually the same animal."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": []
+    },
+    {
       "date": "2026-12-27",
       "displayDate": "Sunday, December 27, 2026",
       "title": "Miami Beach & Miami local news",

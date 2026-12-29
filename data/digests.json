@@ -10,6 +10,136 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-29",
+      "displayDate": "Tuesday, December 29, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Morning Notes for Dec. 29: Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 29, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-29/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "2 hospitalized after charter boat strikes channel marker in Miami Beach",
+              "source": "WSVN 7News",
+              "date": "Dec. 28, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/2-hospitalized-after-charter-boat-strikes-channel-marker-in-miami-beach/"
+            },
+            {
+              "headline": "US strikes Cuba: Miami Beach under ‘high-risk protocol,’ mayor says",
+              "source": "NewsNation",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.newsnationnow.com/us-news/southeast/miami-beach-high-risk-protocol-cuba/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "‘Potential threat’ involving aircraft investigated at Miami International Airport",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.nbcmiami.com/news/local/faa-issued-temporary-ground-stop-at-miami-international-airport/3905000/"
+            },
+            {
+              "headline": "Crews work to extinguish fire at Miami home, officials say",
+              "source": "CBS Miami",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-fire-december-29-2026/"
+            },
+            {
+              "headline": "Supporters, critics of US action against Cuba demonstrate at Torch of Freedom in downtown Miami",
+              "source": "WSVN 7News",
+              "date": "Dec. 28, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/miami-protests-trump-cuba-strikes/"
+            },
+            {
+              "headline": "Miami archbishop calls for peace and change in Cuba",
+              "source": "CBS Miami",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-archbishop-calls-for-peace-and-change-in-cuba/"
+            },
+            {
+              "headline": "Man fatally shot during family dispute in NW Miami-Dade ID'd, deputies say",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.nbcmiami.com/news/local/victim-fatally-shot-after-family-dispute-in-nw-miami-dade-idd-deputies-say/3904942/",
+              "badge": "new development"
+            },
+            {
+              "headline": "Miami Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source says",
+              "source": "CBS Miami",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-dolphins-quarterback-malik-willis/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "New Armored Dinosaur Species Unearthed in Utah",
+              "source": "Sci.News",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html",
+              "summary": "Paleontologists identified Crosspelta deblieuxi, a previously unknown species of armored ankylosaur that lived in eastern Utah about 142 million years ago."
+            },
+            {
+              "headline": "CERN Physicists See Possible Sign of Long-Sought Quantum Leap",
+              "source": "Sci.News",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.sci.news/physics/instantons-15293.html",
+              "summary": "Researchers at CERN's Large Hadron Collider spotted a possible trace of instantons—sudden quantum jumps predicted by strong-force theory that have never been directly observed."
+            },
+            {
+              "headline": "Webb Telescope Brings Hidden Stars to Light",
+              "source": "NASA",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+              "summary": "NASA's James Webb Space Telescope captured a fresh view of NGC 602, a star cluster in the Small Magellanic Cloud sparked 8 million years ago when two shells of hydrogen gas collided."
+            },
+            {
+              "headline": "Physicists just lit up an invisible quantum state hiding inside an ultrathin 2D material",
+              "source": "Earth.com",
+              "date": "Dec. 28, 2026",
+              "url": "https://www.earth.com/science/physicists-just-lit-up-an-invisible-quantum-state-hiding-inside-an-ultrathin-2d-material/",
+              "summary": "Using an electric field, physicists made 'dark excitons'—atom-like quantum states in a two-layer semiconductor that light normally cannot reach—visible for the first time."
+            },
+            {
+              "headline": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
+              "source": "Phys.org",
+              "date": "Dec. 28, 2026",
+              "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+              "summary": "Nitrogen isotopes in ancient air trapped inside Antarctic ice show atmospheric CO₂ peaked roughly 500 years after Antarctic temperatures in four of the last five major warmings."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "NPR (\"AI looked for Planet Nine: Here’s what it found\" — fetch timed out)"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "displayDate": "Monday, December 28, 2026",
       "title": "Miami Beach & Miami local news",

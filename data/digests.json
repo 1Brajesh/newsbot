@@ -10,6 +10,145 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-30",
+      "displayDate": "Wednesday, December 30, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Morning Notes for Dec. 30: Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 30, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-30/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "\"Miami Vice '85\" filming will shut the eastbound Julia Tuttle Causeway to Miami Beach for two Saturdays",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 29, 2026",
+              "url": "https://miamibeachdaily.com/julia-tuttle-causeway-eastbound-closure-filming/"
+            },
+            {
+              "headline": "Man arrested in violent armed robbery at Miami Beach's Posh Hostel, cops say",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.nbcmiami.com/news/local/man-arrested-in-violent-armed-robbery-at-miami-beachs-posh-hostel-cops-say/3905195/"
+            },
+            {
+              "headline": "New police videos, photos released in arrest of rapper Rick Ross in Miami Beach",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.nbcmiami.com/news/local/new-police-videos-photos-released-in-arrest-of-rapper-rick-ross-in-miami-beach/3905208/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [
+            {
+              "headline": "Kevin Arrow Wins $25,000 for No Vacancy, Miami Beach 2026",
+              "source": "City of Miami Beach",
+              "date": "Dec. 22, 2026",
+              "url": "https://www.miamibeachfl.gov/kevin-arrow-wins-25000-for-no-vacancy-miami-beach-2026/",
+              "badge": "older"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "11 hospitalized, including 10 juveniles, after crash in Gladeview, deputies say",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.nbcmiami.com/news/local/11-hospitalized-including-10-juveniles-after-crash-in-gladeview-deputies-say/3905499/"
+            },
+            {
+              "headline": "FAA narrows Cuba flight restrictions, but Americans visiting the island say they can't get home",
+              "source": "CBS Miami",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.cbsnews.com/miami/news/faa-narrows-cuba-flight-restrictions-americans-stranded-havana-strikes-branfman-oneal/",
+              "badge": "new development"
+            },
+            {
+              "headline": "Man dead after car crashes into canal in South Dade, deputies say",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.nbcmiami.com/news/local/man-dead-after-car-crashes-into-canal-in-south-dade-deputies-say/3905205/"
+            },
+            {
+              "headline": "Girl, 13, says she applied pressure to wound after man shot in Miami",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.nbcmiami.com/news/local/girl-13-says-she-applied-pressure-to-wound-after-man-shot-in-miami/3905301/"
+            },
+            {
+              "headline": "Release process begins for actor Pablo Lyle from prison in Florida City",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.nbcmiami.com/news/local/release-process-begins-for-actor-pablo-lyle-from-prison-in-florida-city/3905273/"
+            },
+            {
+              "headline": "Home health aide steals elderly victim's credit cards, buys $16K worth of jewelry, cops say",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.nbcmiami.com/news/local/home-health-aide-steals-elderly-victims-credit-cards-buys-16k-worth-of-jewelry-cops-say/3905189/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "The zombie fungus that inspired \"The Last of Us\" has a disturbing new secret",
+              "source": "ScienceDaily",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+              "summary": "Ants killed by the fungus can stay clinging to plants for at least 10 months, forming eerie corpse \"graveyards.\""
+            },
+            {
+              "headline": "The Earth didn't just crack, it curved. And it was caught on camera",
+              "source": "ScienceDaily",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+              "summary": "Footage of Myanmar's 2025 earthquake gave the first visual proof that faults can slip along curved paths."
+            },
+            {
+              "headline": "Scientists Have Created a Biological Pacemaker Right Inside a Beating Pig Heart",
+              "source": "ScienceAlert",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.sciencealert.com/scientists-have-created-a-biological-pacemaker-right-inside-a-beating-pig-heart",
+              "summary": "Researchers turned heart cells into a living pacemaker inside a beating heart, a possible alternative to implanted devices."
+            },
+            {
+              "headline": "After More Than a Century, This Concrete Can Still Mend Its Own Cracks",
+              "source": "ScienceAlert",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.sciencealert.com/after-more-than-a-century-this-concrete-can-still-mend-its-own-cracks",
+              "summary": "Early reinforced concrete from over 100 years ago turns out to still heal its own cracks."
+            },
+            {
+              "headline": "Black Holes Could Burrow Into The Bellies of Giant Stars And Form 'Black Hole Stars'",
+              "source": "ScienceAlert",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.sciencealert.com/black-holes-could-burrow-into-the-bellies-of-giant-stars-and-form-black-hole-stars",
+              "summary": "A new idea for the mysterious \"little red dots\" Webb spotted in the early universe: black holes growing inside giant stars."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "WSVN 7News and Local 10 section pages returned no article links",
+        "Phys.org feed refused the request (HTTP 429)"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "displayDate": "Tuesday, December 29, 2026",
       "title": "Miami Beach & Miami local news",

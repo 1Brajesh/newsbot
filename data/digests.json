@@ -10,6 +10,156 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2026-12-31",
+      "displayDate": "Thursday, December 31, 2026",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Morning Notes for Dec. 31: County, today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 31, 2026",
+              "url": "https://miamibeachdaily.com/morning-notes-2026-12-31/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Things to do in Miami Beach this weekend, Jan. 1 to 3",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 31, 2026",
+              "url": "https://miamibeachdaily.com/things-to-do-this-weekend/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Palace Bar brings Brazilian drag flair to its New Year's Eve bash, 'Feathers and Fantasies'",
+              "source": "WSVN 7News",
+              "date": "Dec. 30, 2026",
+              "url": "https://wsvn.com/entertainment/deco-drive/south-beach-nye-drag-celebration/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [
+            {
+              "headline": "Lincoln Road Shines Among North America's Top Retail Corridors",
+              "source": "City of Miami Beach",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.miamibeachfl.gov/lincoln-road-shines-among-north-americas-top-retail-corridors/"
+            },
+            {
+              "headline": "Start the Year Connected: Business Resources for Miami Beach Businesses",
+              "source": "City of Miami Beach",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.miamibeachfl.gov/start-the-year-connected-business-resources-for-miami-beach-businesses/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "Mother and daughter dead after shooting in NW Miami-Dade neighborhood",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.nbcmiami.com/news/local/at-least-1-hospitalized-after-reported-shooting-in-nw-miami-dade-neighborhood/3905731/"
+            },
+            {
+              "headline": "Woman killed, 3 others critically injured in UTV rollover crash in southwest Miami-Dade",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.nbcmiami.com/news/local/woman-killed-3-others-critically-injured-in-utv-rollover-crash-in-southwest-miami-dade/3905938/"
+            },
+            {
+              "headline": "South Florida authorities monitor possibility of mass migration from Cuba following U.S. strikes",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.nbcmiami.com/news/local/cuba/south-florida-authorities-monitor-possible-mass-migration/3905834/"
+            },
+            {
+              "headline": "104 Cuba flights canceled at Miami International Airport since Monday as FAA extends restrictions",
+              "source": "CBS Miami",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-international-airport-cuba-flights-canceled-december-30-2026/",
+              "badge": "new development"
+            },
+            {
+              "headline": "Man dead, another hospitalized after industrial accident at NW Miami-Dade plant",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.nbcmiami.com/news/local/2-rushed-to-hospital-after-industrial-accident-in-doral-fire-rescue-says/3905541/"
+            },
+            {
+              "headline": "Downtown Miami to see traffic closures during New Year's Eve event at Bayfront Park",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.nbcmiami.com/news/local/downtown-miami-to-see-traffic-closures-during-new-years-eve-event-at-bayfront-park/3905557/"
+            },
+            {
+              "headline": "Video shows stranded kayakers rescued from Everglades by helicopter",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.nbcmiami.com/news/local/video-shows-stranded-kayakers-rescued-from-everglades-by-helicopter/3905575/"
+            },
+            {
+              "headline": "Miami group gathers donations for Cubans in need ahead of possible shipments",
+              "source": "CBS Miami",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-group-gathers-donations-for-cubans-in-need-we-want-to-make-sure-we-are-ready/"
+            },
+            {
+              "headline": "At Miami's Our Lady of Charity shrine, hope for Cuba mixes with fear after U.S. strikes",
+              "source": "CBS Miami",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.cbsnews.com/miami/news/miami-our-lady-of-charity-shrine-worshippers-us-strikes-cuba-hope-fear-relatives/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "Life on Mars could be hiding just millimeters beneath the surface",
+              "source": "ScienceDaily",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+              "summary": "Scientists outline five ways microbes could survive just under Martian soil by pulling water from the air and staying dormant most of the year, which could guide where we look for life."
+            },
+            {
+              "headline": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+              "source": "ScienceDaily",
+              "date": "Dec. 29, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+              "summary": "Physicists found that tiny swirling magnetic patterns can expose defects inside quantum devices without taking them apart."
+            },
+            {
+              "headline": "Discarded strawberry leaves could help fight Parkinson's",
+              "source": "ScienceDaily",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+              "summary": "Strawberry leaves, usually thrown away, hold more antioxidant polyphenols than the fruit and may protect brain cells from damage linked to Parkinson's."
+            },
+            {
+              "headline": "Do New Year's resolutions really work? Scientists have a surprising answer",
+              "source": "ScienceDaily",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+              "summary": "In a yearlong study, nearly six in ten people were still keeping their resolutions, which goes against the idea that most fail."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "Miami Herald (miamiherald.com local news page timed out)",
+        "Local 10 Miami Beach page (returned 404)"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "displayDate": "Wednesday, December 30, 2026",
       "title": "Miami Beach & Miami local news",

@@ -10,6 +10,155 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2027-01-01",
+      "displayDate": "Friday, January 1, 2027",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Morning Notes for Jan. 1: County, Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Jan. 1, 2027",
+              "url": "https://miamibeachdaily.com/morning-notes-2027-01-01/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Miami Beach development roundup: food truck pilot near Collins and 46th",
+              "source": "Miami Beach Daily",
+              "date": "Jan. 1, 2027",
+              "url": "https://miamibeachdaily.com/miami-beach-development-roundup-jan-1/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Padel club on 17th Street (G5) garage roof asks to add outdoor courts; Design Review Board hears it Jan. 14",
+              "source": "Miami Beach Daily",
+              "date": "Dec. 31, 2026",
+              "url": "https://miamibeachdaily.com/padel-club-17th-street-garage-rooftop/",
+              "badge": "new development"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "It's a girl! Baptist Hospital welcomes first baby of 2027",
+              "source": "NBC 6 South Florida",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.nbcmiami.com/news/local/its-a-girl-baptist-hospital-welcomes-first-baby-of-2027/3906272/"
+            },
+            {
+              "headline": "South Florida man hospitalized after fireworks incident leaves him with severe facial injuries, in critical condition",
+              "source": "CBS News Miami",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.cbsnews.com/miami/news/south-florida-man-hospitalized-after-fireworks-incident-leaves-him-with-severe-facial-injuries-in-critical-condition/"
+            },
+            {
+              "headline": "Child in critical condition after nearly drowning in NE Miami-Dade",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 31, 2026",
+              "url": "https://www.nbcmiami.com/news/local/child-near-drowning-miami-dade/3906071/"
+            },
+            {
+              "headline": "South Florida Cuban families fear deportations to Africa as U.S.-Cuba tensions escalate",
+              "source": "CBS News Miami",
+              "date": "Dec. 31, 2026",
+              "url": "https://www.cbsnews.com/miami/news/cuba-united-states-south-florida-immigration-deportation-africa/"
+            },
+            {
+              "headline": "Tensions rise in Cuba as military presence grows ahead of revolution anniversary",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 31, 2026",
+              "url": "https://www.nbcmiami.com/news/local/cuba/military-presence-revolution-anniversary/3906155/",
+              "badge": "new development"
+            },
+            {
+              "headline": "6 major Miami-Dade criminal cases to watch in 2027",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 31, 2026",
+              "url": "https://www.nbcmiami.com/news/crime/6-major-miami-dade-criminal-cases-to-watch-in-2027/3903999/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Fire leaves damage to South Miami paint and body shop; no injuries reported",
+              "source": "WSVN 7News",
+              "date": "Dec. 30, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/south-miami-paint-body-shop-fire/"
+            },
+            {
+              "headline": "North Miami wraps up holiday season with drive-through food giveaway for residents",
+              "source": "WSVN 7News",
+              "date": "Dec. 30, 2026",
+              "url": "https://wsvn.com/news/local/miami-dade/north-miami-wraps-up-holiday-season-with-drive-through-food-giveaway-for-residents/"
+            },
+            {
+              "headline": "Granddaughter seeks answers in mystery of vanished Miami city attorney",
+              "source": "WSVN 7News",
+              "date": "Dec. 29, 2026",
+              "url": "https://wsvn.com/news/investigations/miami-prosecutor-disappearance-investigation/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "We Finally Know How Ancient Roman Concrete Stood The Test of Time",
+              "source": "ScienceAlert",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.sciencealert.com/we-finally-know-how-ancient-roman-concrete-stood-the-test-of-time",
+              "summary": "Researchers say they've pinned down why Roman concrete, like the nearly 2,000-year-old Pantheon dome, has lasted so long."
+            },
+            {
+              "headline": "Scientists Just Found a Key Missing Step in Destroying 'Forever Chemicals'",
+              "source": "ScienceAlert",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.sciencealert.com/scientists-just-found-a-key-missing-step-in-destroying-forever-chemicals",
+              "summary": "An NJIT-led team worked out how PFAS break apart in a flame, a step toward safely destroying chemicals that never break down on their own."
+            },
+            {
+              "headline": "Astronomers Propose That We Live in a 'Popcorn Universe'",
+              "source": "ScienceAlert",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.sciencealert.com/astronomers-propose-that-we-live-in-a-popcorn-universe",
+              "summary": "Galaxy collisions about 10 billion years ago fed black holes that 'popped' with jets like kernels, and astronomers can see it happening."
+            },
+            {
+              "headline": "Nightmare-Inducing Study Reveals We Share Our Homes With More Than 2,000 Species of Creepy Crawlies",
+              "source": "ScienceAlert",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.sciencealert.com/nightmare-inducing-study-reveals-we-share-our-homes-with-more-than-2000-species-of-creepy-crawlies",
+              "summary": "A citizen-science project spanning nearly 30 years counted over 2,000 species of bugs and other critters living indoors with people in the US and Canada."
+            },
+            {
+              "headline": "A Distinct New Type of Diabetes Has Officially Been Recognized in The US",
+              "source": "ScienceAlert",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us",
+              "summary": "The American Diabetes Association now recognizes malnutrition-related 'type 5' diabetes, thought to affect up to 25 million people worldwide."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": []
+    },
+    {
       "date": "2026-12-31",
       "displayDate": "Thursday, December 31, 2026",
       "title": "Miami Beach & Miami local news",

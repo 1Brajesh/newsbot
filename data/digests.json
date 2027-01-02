@@ -10,6 +10,213 @@
   "title": "Miami Beach & Miami local news",
   "digests": [
     {
+      "date": "2027-01-02",
+      "displayDate": "Saturday, January 2, 2027",
+      "title": "Miami Beach & Miami local news",
+      "sections": [
+        {
+          "name": "Miami Beach",
+          "stories": [
+            {
+              "headline": "Morning Notes for Jan. 2: County, Today and this week",
+              "source": "Miami Beach Daily",
+              "date": "Jan. 2, 2027",
+              "url": "https://miamibeachdaily.com/morning-notes-2027-01-02/",
+              "badge": "roundup"
+            },
+            {
+              "headline": "Amendment 3 would cost Miami Beach $5.4 million in its first year, city now estimates",
+              "source": "Red Sidewalks",
+              "date": "Jan. 2, 2027",
+              "url": "https://redsidewalks.com/stories/2027-01-02-amendment-3-city-estimate-cuts-list/",
+              "summary": "The city also expects possible service cuts, including lifeguard jobs, to return for discussion.",
+              "badge": "new development"
+            },
+            {
+              "headline": "Miami Beach police say major crime fell 15% in 2026, car thefts and robberies by nearly half",
+              "source": "Red Sidewalks",
+              "date": "Dec. 31, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-31-miami-beach-police-2026-crime-down/"
+            },
+            {
+              "headline": "Miami Beach has no money yet for a Sunset Harbour sewer study as two towers seek approval",
+              "source": "Red Sidewalks",
+              "date": "Jan. 1, 2027",
+              "url": "https://redsidewalks.com/stories/2027-01-01-sunset-harbour-sewer-study-unfunded/"
+            },
+            {
+              "headline": "Want a free shade tree outside your building? Miami Beach takes requests Jan. 5 to Feb. 28",
+              "source": "Red Sidewalks",
+              "date": "Dec. 31, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-31-free-shade-trees-form-jan-5/"
+            },
+            {
+              "headline": "Miami Beach lowers the Pride flag at City Hall for the last time as state DEI ban takes effect",
+              "source": "Red Sidewalks",
+              "date": "Dec. 31, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-31-pride-flag-lowered-city-hall-sb-1134/"
+            },
+            {
+              "headline": "Miami Beach Pride sets April 9–11 for its 2027 festival and Ocean Drive parade",
+              "source": "Red Sidewalks",
+              "date": "Jan. 1, 2027",
+              "url": "https://redsidewalks.com/stories/2027-01-01-miami-beach-pride-2027-dates/"
+            },
+            {
+              "headline": "Judge orders Rabbi Shmuley Boteach to pay the Fontainebleau $160,265 in legal fees",
+              "source": "Red Sidewalks",
+              "date": "Jan. 1, 2027",
+              "url": "https://redsidewalks.com/stories/2027-01-01-boteach-fontainebleau-fees-160000/"
+            },
+            {
+              "headline": "Faena House penthouse sells for $30 million, Miami Beach's priciest condo sale of 2026",
+              "source": "Red Sidewalks",
+              "date": "Jan. 1, 2027",
+              "url": "https://redsidewalks.com/stories/2027-01-01-faena-house-penthouse-30-million/"
+            },
+            {
+              "headline": "The Bass calls for Miami-Dade teen artists; submissions due Feb. 7",
+              "source": "Red Sidewalks",
+              "date": "Jan. 1, 2027",
+              "url": "https://redsidewalks.com/stories/2027-01-01-bass-teen-art-exhibition-feb-7/"
+            },
+            {
+              "headline": "Commissioner Dominguez hands out drink covers to Miami Beach bars for high season",
+              "source": "Red Sidewalks",
+              "date": "Jan. 1, 2027",
+              "url": "https://redsidewalks.com/stories/2027-01-01-dominguez-drink-covers-bars/"
+            },
+            {
+              "headline": "Three killed, six seriously hurt in Miami Beach crashes last spring, city report shows",
+              "source": "Red Sidewalks",
+              "date": "Dec. 31, 2026",
+              "url": "https://redsidewalks.com/stories/2026-12-31-spring-crashes-three-deaths-report/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "City of Miami Beach press releases",
+          "stories": [],
+          "notes": [
+            {
+              "text": "No new press releases since the last digest.",
+              "linkText": "Press releases page",
+              "url": "https://www.miamibeachfl.gov/city-hall/communications/press-releases/"
+            }
+          ]
+        },
+        {
+          "name": "Miami / Miami-Dade",
+          "stories": [
+            {
+              "headline": "3 people critically injured after being struck by vehicle in Miami hit-and-run",
+              "source": "NBC 6 South Florida",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.nbcmiami.com/news/local/3-people-critically-injured-after-being-struck-by-vehicle-in-miami-hit-and-run/3906303/",
+              "summary": "Police detained one person after the early New Year's Day hit-and-run in Wynwood."
+            },
+            {
+              "headline": "SUV crashes into Courtyard Marriott in downtown Miami",
+              "source": "WSVN 7News",
+              "date": "Jan. 1, 2027",
+              "url": "https://wsvn.com/news/local/miami-dade/suv-crashes-into-courtyard-marriott-in-downtown-miami/"
+            },
+            {
+              "headline": "Second arrest made in Allapattah shooting involving woman, her boyfriend and ex-boyfriend",
+              "source": "Local 10 News",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.local10.com/news/local/2027/01/01/second-arrest-made-in-allapattah-shooting-involving-woman-her-boyfriend-and-ex-boyfriend/"
+            },
+            {
+              "headline": "Cuba acknowledges producing military drones as Trump says more strikes are possible",
+              "source": "NBC 6 South Florida",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.nbcmiami.com/news/local/cuba/cuban-officials-acknowledge-producing-military-drones/3906361/",
+              "summary": "Cuba acknowledged producing military drones at a facility hit by earlier U.S. attacks, while Trump said further strikes are possible.",
+              "badge": "new development"
+            },
+            {
+              "headline": "State Department issues regional security alert for Caribbean due to ‘complex’ relations with Cuba; travelers at MIA react to warning",
+              "source": "WSVN 7News",
+              "date": "Dec. 31, 2026",
+              "url": "https://wsvn.com/news/us-world/us-state-dept-caribbean-alert/"
+            },
+            {
+              "headline": "Here's when students return to classes at South Florida schools",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 31, 2026",
+              "url": "https://www.nbcmiami.com/news/local/heres-when-students-return-to-classes-at-south-florida-schools/3905354/",
+              "summary": "Miami-Dade public school students and teachers return to classes Monday, Jan. 4."
+            },
+            {
+              "headline": "New aerospace and aviation programs take off in Miami-Dade and Broward",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 31, 2026",
+              "url": "https://www.nbcmiami.com/news/local/education-on-6/miami-dade-broward-schools-introduce-new-aerospace-and-aviation-programs-for-students/3904002/"
+            },
+            {
+              "headline": "Utah stifles Miami to win Fiesta Bowl and advance in College Football Playoff",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.nbcmiami.com/news/sports/ncaaf/miami-utah-college-football-playoff-fiesta-bowl-score/3905866/"
+            },
+            {
+              "headline": "3 hospitalized after incident involving multiple vehicles in NW Miami-Dade, fire rescue says",
+              "source": "NBC 6 South Florida",
+              "date": "Dec. 30, 2026",
+              "url": "https://www.nbcmiami.com/news/local/3-hospitalized-after-incident-involving-multiple-vehicles-in-nw-miami-dade-fire-rescue-says/3905531/"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Interesting news",
+          "stories": [
+            {
+              "headline": "A Lime That Survived 750 Years in a Desert Cave Is The Most Complete Fruit of Its Kind Ever Found",
+              "source": "ScienceAlert",
+              "date": "Jan. 2, 2027",
+              "url": "https://www.sciencealert.com/a-lime-that-survived-750-years-in-a-desert-cave-is-the-most-complete-fruit-of-its-kind-ever-found",
+              "summary": "A Key lime preserved for about 750 years in a dry cave still has its segments and two seeds, offering a glimpse of ancient fruit."
+            },
+            {
+              "headline": "Something Strange Is Happening to Lightning Around China's Offshore Wind Farms",
+              "source": "ScienceAlert",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.sciencealert.com/something-strange-is-happening-to-lightning-around-chinas-offshore-wind-farms",
+              "summary": "Twenty years of data show substantially more lightning around China's offshore wind farms than over nearby waters."
+            },
+            {
+              "headline": "Wildcats breed in England for first time in a century",
+              "source": "BBC News",
+              "date": "Dec. 31, 2026",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
+              "summary": "Critically endangered wildcats are breeding in the English countryside again, more than a hundred years after disappearing from the wild there."
+            },
+            {
+              "headline": "How Disappearing Beavers May Have Spread a Human Language",
+              "source": "ScienceAlert",
+              "date": "Jan. 1, 2027",
+              "url": "https://www.sciencealert.com/how-disappearing-beavers-may-have-spread-a-human-language",
+              "summary": "Researchers suggest that the disappearance of beavers in Siberia thousands of years ago may have pushed people westward, spreading an ancestor of Finnish and Hungarian."
+            },
+            {
+              "headline": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+              "source": "ScienceDaily",
+              "date": "Dec. 31, 2026",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+              "summary": "Scientists in Brazil identified a new species of secretive burrowing amphibian named after Maria, an enslaved woman who helped plant thousands of trees."
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "sourcesNote": [
+        "Miami Herald (miamiherald.com failed to load Miami-Dade local news after repeated attempts)."
+      ]
+    },
+    {
       "date": "2027-01-01",
       "displayDate": "Friday, January 1, 2027",
       "title": "Miami Beach & Miami local news",
